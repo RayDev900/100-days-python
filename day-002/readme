@@ -1,0 +1,44 @@
+# Sistema de Login y CRUD en Python
+
+## Descripción
+
+Proyecto desarrollado en Python para practicar Programación Orientada a Objetos (POO), aplicando conceptos de **encapsulación**, **properties (@property)** y **dataclasses**. El sistema implementa un login básico y operaciones CRUD para la gestión de usuarios y productos.
+
+## Funcionalidades
+
+- Inicio de sesión.
+- Gestión de usuarios.
+- Gestión de productos.
+- Operaciones CRUD (Crear, Leer, Actualizar y Eliminar).
+- Conexión a base de datos SQLite.
+
+## Estructura del Proyecto
+
+```text
+day-002/
+│
+├── assets/
+├── dao/
+│   ├── producto_dao.py
+│   └── usuario_dao.py
+│
+├── database/
+│   ├── conexion.py
+│   └── crear_bd.py
+│
+├── models/
+├── views/
+├── main.py
+└── README.md
+```
+
+## Tecnologías
+
+- Python 3
+- SQLite
+- Dataclasses
+- Programación Orientada a Objetos (POO)
+
+## Objetivo
+
+Aplicar los conceptos de encapsulación, propiedades (`@property`), dataclasses y organización del código mediante una aplicación sencilla con autenticación y operaciones CRUD.
